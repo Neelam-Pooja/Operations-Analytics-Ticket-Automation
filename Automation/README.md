@@ -41,13 +41,13 @@ Google Sheets – Add a Row
 
 ## Scenario Screenshot
 
-![Make.com Scenario Overview](../images/make-scenario-overview.png)
+![Make.com Scenario Overview](../Images/make-scenario-overview.png)
 
 ## Filter Configuration
 
 The workflow uses a filter to check whether the ticket status equals `completed`.
 
-![Make.com Filter Configuration](../images/make-scenario-filter.png)
+![Make.com Filter Configuration](../Images/make-scenario-filter.png)
 
 ## Automation Log
 
