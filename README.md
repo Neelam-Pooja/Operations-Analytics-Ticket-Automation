@@ -40,7 +40,7 @@ The dataset was prepared and checked before being used in Power BI.
 
 ## Dashboard Preview
 
-![Operations Analytics Dashboard](images/operations-dashboard.png)
+![Operations Analytics Dashboard](Images/operations-dashboard.png)
 
 ## Key Performance Indicators (KPIs)
 
@@ -58,25 +58,25 @@ The dataset was prepared and checked before being used in Power BI.
 
 ### 1. Priority Distribution
 
-![Priority Distribution](images/priority-distribution.png)
+![Priority Distribution](Images/priority-distribution.png)
 
 Displays the distribution of tickets across High, Medium and Low priority categories.
 
 ### 2. SLA Status Analysis
 
-![SLA Analysis](images/sla-analysis.png)
+![SLA Analysis](Images/sla-analysis.png)
 
 Shows tickets classified as SLA Met, SLA Breached and Pending.
 
 ### 3. Agent Productivity
 
-![Agent Productivity](images/agent-productivity.png)
+![Agent Productivity](Images/agent-productivity.png)
 
 Compares the number of resolved tickets across support agents.
 
 ### 4. Monthly Ticket Trend
 
-![Monthly Ticket Trend](images/monthly-ticket-trend.png)
+![Monthly Ticket Trend](Images/monthly-ticket-trend.png)
 
 Displays monthly ticket volume to help understand changes in ticket activity over time.
 
@@ -114,11 +114,11 @@ The workflow checks newly detected rows against the configured condition and log
 
 **Scenario Overview**
 
-![Make Scenario Overview](images/make-scenario-overview.png)
+![Make Scenario Overview](Images/make-scenario-overview.png)
 
 **Filter Configuration**
 
-![Make Scenario Filter](images/make-scenario-filter.png)
+![Make Scenario Filter](Images/make-scenario-filter.png)
 
 ### View the Public Make.com Scenario
 
