@@ -142,13 +142,13 @@ The public scenario page provides a view of the shared workflow. Running or modi
 operations-analytics-and-ticket-automation/
 │
 ├── README.md
-├── dataset/
+├── Dataset/
 │   └── Operations-Analytics.xlsx
-├── powerbi/
+├── PowerBI/
 │   └── Operations-Analytics.pbix
-├── report/
+├── Report/
 │   └── Operations-Analytics.pdf
-├── images/
+├── Images/
 │   ├── operations-dashboard.png
 │   ├── priority-distribution.png
 │   ├── sla-analysis.png
@@ -156,7 +156,7 @@ operations-analytics-and-ticket-automation/
 │   ├── monthly-ticket-trend.png
 │   ├── make-scenario-overview.png
 │   └── make-scenario-filter.png
-└── automation/
+└── Automation/
     └── README.md
 ```
 
