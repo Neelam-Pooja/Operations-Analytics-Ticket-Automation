@@ -4,7 +4,7 @@
 
 This document explains the basic ticket status automation workflow configured using Make.com and Google Sheets.
 
-The purpose of this workflow is to identify newly detected ticket records that meet a specified status condition and automatically record them in an automation log.
+The purpose of this workflow is to identify newly detected ticket records that meet a specified status condition and automatically record them in an Alerts.
 
 ## Tools Used
 
@@ -29,7 +29,7 @@ Only records matching this condition continue through the workflow.
 
 **Step 3 – Add a Row**
 
-Google Sheets adds a corresponding record to the Automation_Log sheet.
+Google Sheets adds a corresponding record to the Alerts sheet.
 
 ## Scenario Workflow
 
@@ -49,9 +49,9 @@ The workflow uses a filter to check whether the ticket status equals `completed`
 
 ![Make.com Filter Configuration](../Images/make-scenario-filter.png)
 
-## Automation Log
+## Alerts
 
-The destination sheet is named `Automation_Log`.
+The destination sheet is named `Alerts`.
 
 It records the qualifying ticket information and processing date.
 
