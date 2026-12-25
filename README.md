@@ -108,7 +108,7 @@ A basic workflow automation was configured using Make.com and Google Sheets.
 2. Filter – Status equals `completed`
 3. Google Sheets – Add a Row to the Automation_Log sheet
 
-The workflow checks newly detected rows against the configured condition and logs qualifying records in the automation log sheet.
+The workflow checks newly detected rows against the configured condition and logs qualifying records in the Alerts sheet.
 
 ### Automation Screenshots
 
